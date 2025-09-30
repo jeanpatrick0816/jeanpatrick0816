@@ -1,19 +1,19 @@
 ## 👋 Hi, I am Jean Patrick
 
-**`Python Developer | Backend Developer | AI/ML Developer`**
+**`Cloud & Backend Engineer | Node.js, Python, AWS, AI`**
 
-I am a passionate Python developer who loves building scalable backends, APIs, baaS, Applications, and automation tools.
-My work spans across FastAPI, Django, Flask, data pipelines, and AI/ML integrations.
-I enjoy writing clean, reusable code and contributing to open source projects.
+🚀 Backend Developer with expertise in building scalable, high-performance systems using Node.js and Python. Skilled in designing cloud-native applications with AWS, integrating AI-driven solutions, and optimizing backend architectures for efficiency and reliability.
+
+Passionate about solving complex challenges through clean, maintainable code and leveraging modern technologies to deliver impactful solutions. Experienced in API development, cloud infrastructure, and deploying intelligent applications powered by AI.
 
 ---
 
 ### 🛠️ Tech Stack
 
-- 🐍 **Languages:** Python, JavaScript/TypeScript, C#, C++, Java, Go, SQL, Bash, React, Vue
-- ⚡ **Frameworks:** FastAPI, Django, Flask, React, Node.js, Next js, Express js, SpringBoot, ASP.NET
-- 🗄️ **Databases:** PostgreSQL, MySQL, MongoDB, SQLite, MSSQL  
-- ☁️ **Cloud & DevOps:** Docker, GitHub Actions, AWS, Linux (Ubuntu)  
+- 🐍 **Languages:** Python, NodeJS, TypeScript, SQL, Bash
+- ⚡ **Frameworks:** FastAPI, Django, Flask, React, Node.js, Next js, Express js, Serverless Framework, AWS SAM, CDK
+- 🗄️ **Databases:** PostgreSQL, MySQL, MongoDB, AWS DynamoDB  
+- ☁️ **Cloud & DevOps:** Docker, GitHub Actions, AWS, GCP, Azure  
 - 🤖 **Other:** Pandas, NumPy, Scikit-learn, TensorFlow, OpenCV, Keras, PyTorch, Yolo  
 
 ---
